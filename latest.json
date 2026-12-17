@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "versionCode": 17,
+  "version": "1.7.0",
+  "versionCode": 18,
   "apkUrl": "https://raw.githubusercontent.com/ElangovanNagarajan/filmax-releases/main/70mm-Filmax-arm64.apk",
-  "notes": "Theater name opens that theater's page in BookMyShow. Short one-line warnings (e.g. \"BMS: Rohini not found\"). Updates always download the newest build."
+  "notes": "Filter a watch by format (IMAX, Infinity Vision, 4DX — type any, new ones included) and by language. Alerts when a theater releases seats it was holding back, with your own note of which seats to check. A show only district.in lists now opens district's seat page instead of a dead button."
 }
