@@ -1,6 +1,6 @@
 {
-  "version": "1.7.2",
-  "versionCode": 20,
+  "version": "1.8.0",
+  "versionCode": 21,
   "apkUrl": "https://raw.githubusercontent.com/ElangovanNagarajan/filmax-releases/main/70mm-Filmax-arm64.apk",
-  "notes": "Cleaner form: no helper text under the fields and no placeholder text inside them. A watch shows a seat icon when release alerts are on, nothing when off, and the reminder reads NOTE: ..."
+  "notes": "SEAT VIEW: long-press any show time to see that show's live seat map inside the app — row letters, seat numbers, grey for taken or held back, green for free. Pinch to zoom. Fetched only when you ask, with strict limits so BookMyShow never blocks the watcher."
 }
