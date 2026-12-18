@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "versionCode": 18,
+  "version": "1.7.1",
+  "versionCode": 19,
   "apkUrl": "https://raw.githubusercontent.com/ElangovanNagarajan/filmax-releases/main/70mm-Filmax-arm64.apk",
-  "notes": "Filter a watch by format (IMAX, Infinity Vision, 4DX — type any, new ones included) and by language. Alerts when a theater releases seats it was holding back, with your own note of which seats to check. A show only district.in lists now opens district's seat page instead of a dead button."
+  "notes": "Shorter hints under each field. The seat note is now labelled a reminder (it is printed in the alert, not checked), and each watch shows whether seat-release alerts are armed. Typing a full format name like \"imax 3d\" now reliably matches only that format."
 }
